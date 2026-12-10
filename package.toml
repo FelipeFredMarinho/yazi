@@ -1,0 +1,7 @@
+[plugin]
+deps = []
+
+[[flavor.deps]]
+use = "mukhlisakbr/solarized-osaka"
+rev = "805fe48"
+hash = "ed9f7adb33aa503d27923151ec59c4ad"
