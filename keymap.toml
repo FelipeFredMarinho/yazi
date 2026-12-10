@@ -10,6 +10,9 @@ append_keymap = [
   { on = [ "g", "n", "v" ], run = "cd ~/.config/nvim", desc = "Go ~/.config/nvim" },
   { on = [ "g", "z" ], run = "cd ~/.config/zsh", desc = "Go ~/.config/zsh" },
   { on = [ "g", "f" ], run = "cd ~/.config/dotfiles", desc = "Go ~/.config/dotfiles" },
-  { on = [ "g", "H" ], run = "cd ~/.config/hypr", desc = "Go ~/.config/hypr" },
+  { on = [ "g", "x" ], run = "cd ~/.config/Xorg", desc = "Go ~/.config/Xorg" },
+  { on = [ "g", "W" ], run = "cd ~/Coding/Work", desc = "Go ~/Coding/Work" },
+  { on = [ "g", "H" ], run = "cd ~/Coding/Work/HW", desc = "Go ~/Coding/Work/HW" },
+  { on = [ "g", "T" ], run = "cd ~/Coding/Work/Tools", desc = "Go ~/Coding/Work/Tools" },
 ]
 
