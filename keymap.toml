@@ -9,6 +9,7 @@ append_keymap = [
   { on = [ "g", "l" ], run = "cd ~/.local", desc = "Go ~/.local" },
   { on = [ "g", "n", "v" ], run = "cd ~/.config/nvim", desc = "Go ~/.config/nvim" },
   { on = [ "g", "z" ], run = "cd ~/.config/zsh", desc = "Go ~/.config/zsh" },
+  { on = [ "g", "f" ], run = "cd ~/.config/dotfiles", desc = "Go ~/.config/dotfiles" },
   { on = [ "g", "H" ], run = "cd ~/.config/hypr", desc = "Go ~/.config/hypr" },
 ]
 
